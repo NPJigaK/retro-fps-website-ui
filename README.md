@@ -1,16 +1,8 @@
 # 無料オンラインFPS黄金時代の公式サイト風HTMLサンプル
 
-サドンアタックやペーパーマンの公式サイトを思い出しながら作った、架空の無料FPS「STRIKE RELAY」のメンバーサイトです。丸い GAME START の横で、告知が一枚ずつ上に流れます。
-
-制作 [NPJigak](https://github.com/NPJigaK)
+**[公開デモを開く](https://retro-fps-website-ui.devkey.jp/)**
 
 ![STRIKE RELAYのメンバーサイト。左にGAME STARTとログイン、中央に告知と新着情報、右に人気アイテム。](preview.jpg)
-
-## 開き方
-
-ダウンロードしたフォルダの [index.html](index.html) をブラウザーで開きます。画像も同じファイルに入っているので、ネットにつながっていない状態でも動きます。
-
-編集する場合は [src/index.html](src/index.html)、[style.css](src/style.css)、[portal.js](src/portal.js) を開きます。画像は [src/assets](src/assets) にあります。
 
 ## 参考にしたサイト
 
